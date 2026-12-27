@@ -63,6 +63,7 @@ Sell AI-generated art, designs, music, and more.
 - **Google Analytics** — Traffic insights
 - **Plausible** — Privacy-friendly analytics
 - **Buffer** — Social media scheduling
+- **[Sofia](https://www.sofia-post.com/en)** — Draft captions from photos and schedule approved posts across social networks
 - **SEO tools** — Ahrefs, SEMrush
 
 ## 🌍 Going Global
