@@ -51,6 +51,7 @@ Sell AI-generated art, designs, music, and more.
 - **ChatGPT / Claude** — Content generation and ideation
 - **Midjourney / DALL-E** — AI image generation
 - **Runway** — AI video creation
+- **[LobbyClip](https://www.lobbyclip.com/)** — Two-photo Hotel Lobby-style AI duo videos; paid per video.
 - **ElevenLabs** — AI voice synthesis
 
 ### Business & Distribution
